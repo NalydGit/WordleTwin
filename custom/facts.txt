@@ -1,0 +1,36 @@
+# One fact per line. A fact is earned every few wins in a row (see rewardEvery in settings.js); none repeat until all are earned.
+# Lines starting with # are ignored. Replace these with your own!
+Honey never spoils. Edible honey has been found in ancient Egyptian tombs.
+Octopuses have three hearts.
+Yeeees - Mallory at the Costco gas station as her gas is pumped
+You are not allowed to loop around and reverse park at Costco
+Pickles is a very intuitive eater. I have always said this.
+Pickles loves baths. She always lets me bathe her.
+Larry is still coaching Jerry through scare school with Pickles.
+Bananas are berries, but strawberries are not.
+A day on Venus is longer than a year on Venus.
+Wombats produce cube-shaped droppings.
+I used to be called the big cheese back in high school
+The only way to stop eating chips and salsa is by being shot by a sniper in the face
+Sharks are older than trees. They have existed for over 400 million years.
+A group of flamingos is called a flamboyance.
+Scotland's national animal is the unicorn.
+Sea otters sometimes hold hands while they sleep so they don't drift apart.
+Butterflies taste with their feet.
+The Anglo-Zanzibar War of 1896 lasted roughly 40 minutes, the shortest war on record.
+Dolphins sleep with one half of their brain at a time.
+Lightning can be about five times hotter than the surface of the sun.
+Honeybees can learn to recognize human faces.
+Koalas have fingerprints that are remarkably similar to human ones.
+Bubble wrap was originally invented as textured wallpaper.
+Venus is hotter than Mercury, even though Mercury is closer to the sun.
+Polar bears have black skin under their white-looking fur.
+Sloths can slow their heart rate and hold their breath for up to about 40 minutes.
+Oxford University was teaching students before the Aztec Empire existed.
+Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.
+A group of crows is called a murder.
+A group of owls is called a parliament.
+Cows form close friendships and get stressed when separated from their friends.
+Mount Everest grows by a few millimeters every year.
+The Eiffel Tower can grow several centimeters taller in hot weather.
+Hot water can sometimes freeze faster than cold water, a puzzle known as the Mpemba effect.
