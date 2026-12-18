@@ -135,10 +135,15 @@ $('#fot').textContent=M.factsButton||'My facts';
 if(!log.length){const p=document.createElement('p');p.style.textAlign='center';p.textContent='No facts yet. '+(M.rewardMode==='daily'?'Win a puzzle to earn today’s fact!':'Win '+(M.rewardEvery||3)+' puzzles in a row to earn one!')+'';box.appendChild(p)}
 log.forEach(x=>{const p=document.createElement('p');p.style.margin='10px 0';const d=document.createElement('small');d.style.opacity='.6';d.textContent=x.d;p.appendChild(d);p.appendChild(document.createElement('br'));p.appendChild(document.createTextNode(x.t));box.appendChild(p)});
 $('#menu').classList.remove('on');$('#fo').classList.add('on')};
+// lock the page: no pinch zoom and no scrolling around (set allowZoom: true in settings to allow zooming)
+if(!M.allowZoom){document.documentElement.classList.add('lock');
+const mv=document.querySelector('meta[name=viewport]');if(mv)mv.content='width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover';
+['gesturestart','gesturechange','gestureend'].forEach(ev=>document.addEventListener(ev,e=>e.preventDefault(),{passive:false}));
+document.addEventListener('touchmove',e=>{if(e.touches.length>1)e.preventDefault()},{passive:false})}
 // developer trick: triple-tap the title to flash the answer (only when devPeek is true in settings)
 {let taps=[];$('h1').addEventListener('click',()=>{if(!M.devPeek)return;const t=Date.now();taps=taps.filter(x=>t-x<900);taps.push(t);
 if(taps.length>=3){taps=[];const el=$('#dev');el.textContent=target.toUpperCase();el.classList.add('on');clearTimeout(el.h);el.h=setTimeout(()=>el.classList.remove('on'),(M.devPeekSeconds||1)*1000)}})}
-$('#info').textContent=`Kit v4 · ${words.length} answers · ${valid.size} valid guesses · ${defs.size} definitions`;
+$('#info').textContent=`Kit v5 · ${words.length} answers · ${valid.size} valid guesses · ${defs.size} definitions`;
 load(S.next||1);
 if(M.startupGreeting==='splash')splash();else bubble();
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
