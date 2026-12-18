@@ -17,7 +17,8 @@ self.MESSAGES = {
   completerMin: 3,                 // Word Completer helps after this many letters
   devPeek: true,                  // developer trick: triple-tap the game title to flash the answer for a moment
   devPeekSeconds: 1,               // how long the answer shows
-  
+  allowZoom: false,                // false = page cannot be pinch-zoomed or scrolled around; true allows zooming
+ 
   // --- Reward facts (custom/facts.txt) ---
   rewardsEnabled: true,            // false turns the reward system off
   rewardMode: "streak",            // "streak" = a fact every N wins in a row, "daily" = first win of each day
