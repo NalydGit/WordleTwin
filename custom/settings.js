@@ -4,7 +4,7 @@
 // ============================================================
 self.MESSAGES = {
   // --- Identity: CHANGE THESE for every copy so two copies never share saved data ---
-  appName: "TWordle",           // shown in the title bar and the home-screen name
+  appName: "Twordle",           // shown in the title bar and the home-screen name
   storageKey: "wordle-twin",     // unique per copy, e.g. "wordle-sam"
   cacheName: "wordle-twin-files",         // unique per copy, e.g. "wordle-sam-files"
 
@@ -22,9 +22,9 @@ self.MESSAGES = {
   rewardEvery: 3,                  // N for "streak" mode (3 = a fact at 3, 6, 9... wins in a row)
   rewardRequiresNoHints: false,    // true = only hint-free wins count (and hint-free streaks)
   rewardImage: "custom/img/reward.jpg",   // picture shown in the reward popup
-  rewardTitle: "You earned a fact!",
+  rewardTitle: "Pookie Fact - Did you knows:",
   rewardButton: "Nice!",
-  factsButton: "My facts",         // label of the menu button that lists earned facts
+  factsButton: "Ma facts",         // label of the menu button that lists earned facts
 
   // --- Hint wording ---
   hintButton: "Imma need a pookie hint",  // label on the menu button
@@ -32,8 +32,8 @@ self.MESSAGES = {
   noMoreHints: "No more pookie hints. You’ve got this!",
 
   // --- Pictures (in custom/img) ---
-  winImages: 17,                    // how many pictures are in custom/img/win (1.jpg, 2.jpg, ...)
-  lossImages: 17,                   // how many pictures are in custom/img/loss
+  winImages: 18,                    // how many pictures are in custom/img/win (1.jpg, 2.jpg, ...)
+  lossImages: 18,                   // how many pictures are in custom/img/loss
   definitionCat: "custom/img/speaker.jpg",  // picture that "speaks" each definition
   hintCat: "custom/img/hint.jpg",           // picture on the hint button and strip
 
