@@ -52,6 +52,8 @@ button{font:inherit;color:inherit;background:var(--tile);border:0;border-radius:
 #rw.on .card{animation:cardpop .35s ease-out}
 #dev{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 10px);transform:translateX(-50%);padding:8px 18px;background:#f4f4f2;color:#121213;border-radius:12px;font:700 22px system-ui,sans-serif;letter-spacing:.2em;opacity:0;pointer-events:none;z-index:9;transition:opacity .15s}
 #dev.on{opacity:1}
+html.lock,html.lock body{touch-action:none;overflow:hidden;overscroll-behavior:none}
+html.lock .card{touch-action:pan-y;overscroll-behavior:contain}
 #bub::before{content:"";position:absolute;top:-12px;left:50%;margin-left:-12px;border:12px solid transparent;border-top:0;border-bottom-color:#f4f4f2}
 #bub.on{opacity:1;animation:pop .45s cubic-bezier(.3,1.6,.5,1) forwards}
 @keyframes pop{from{transform:translateX(-50%) scale(.6)}to{transform:translateX(-50%) scale(1)}}
