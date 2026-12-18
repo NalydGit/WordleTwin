@@ -10,8 +10,8 @@ self.MESSAGES = {
 
   // --- Behavior ---
   startupGreeting: "bubble",       // "bubble" (nickname greeting) or "splash" (jokes screen)
-  bubbleSeconds: 4,                // how long greeting / win / loss bubbles stay
-  definitionSeconds: 4,            // how long a definition stays
+  bubbleSeconds: 3,                // how long greeting / win / loss bubbles stay
+  definitionSeconds: 3,            // how long a definition stays
   quickWinMax: 3,                  // wins in this many guesses or fewer use quick.txt
   maxHints: 2,                     // hints allowed per puzzle
   completerMin: 3,                 // Word Completer helps after this many letters
