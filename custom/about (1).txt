@@ -1,0 +1,7 @@
+# The message shown when someone taps "About" in the menu.
+# Blank lines start a new paragraph. Lines starting with # are ignored. Delete all the text to hide the About button.
+This game was made just for you.
+
+Win three puzzles in a row to earn a fun fact, and tap "My facts" to see them all.
+
+Have fun!
