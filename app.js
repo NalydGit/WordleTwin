@@ -143,7 +143,7 @@ document.addEventListener('touchmove',e=>{if(e.touches.length>1)e.preventDefault
 // developer trick: triple-tap the title to flash the answer (only when devPeek is true in settings)
 {let taps=[];$('h1').addEventListener('click',()=>{if(!M.devPeek)return;const t=Date.now();taps=taps.filter(x=>t-x<900);taps.push(t);
 if(taps.length>=3){taps=[];const el=$('#dev');el.textContent=target.toUpperCase();el.classList.add('on');clearTimeout(el.h);el.h=setTimeout(()=>el.classList.remove('on'),(M.devPeekSeconds||1)*1000)}})}
-$('#info').textContent=`Kit v5 · ${words.length} answers · ${valid.size} valid guesses · ${defs.size} definitions`;
+$('#info').textContent=`Kit v6 · ${words.length} answers · ${valid.size} valid guesses · ${defs.size} definitions`;
 load(S.next||1);
 if(M.startupGreeting==='splash')splash();else bubble();
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
