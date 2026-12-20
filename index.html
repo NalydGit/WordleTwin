@@ -55,7 +55,10 @@ button{font:inherit;color:inherit;background:var(--tile);border:0;border-radius:
 html.lock,html.lock body{overflow:hidden;overscroll-behavior:none}
 html.lock header,html.lock #board,html.lock #kb,html.lock #hintbar{touch-action:none}
 html.lock .card{touch-action:pan-y;overscroll-behavior:contain}
-#fo .card,#menu .card{display:flex;flex-direction:column;overflow:hidden}
+#fo .card,#menu .card,#ab .card{display:flex;flex-direction:column;overflow:hidden}
+#abi{display:block;flex:none;width:160px;height:160px;object-fit:cover;border-radius:18px;margin:0 auto 12px;background:#f4f4f2}
+#abh{margin:0 0 8px}
+#abt{flex:1 1 auto;min-height:0;overflow-y:auto;white-space:pre-line;font-size:17px;line-height:1.4;overscroll-behavior:contain;touch-action:pan-y}
 #fl,#mbody{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y}
 #mbody{padding:2px}
 #bub::before{content:"";position:absolute;top:-12px;left:50%;margin-left:-12px;border:12px solid transparent;border-top:0;border-bottom-color:#f4f4f2}
@@ -70,8 +73,9 @@ html.lock .card{touch-action:pan-y;overscroll-behavior:contain}
 <div class="ov" id="menu"><div class="card col"><h2 style="margin:0">Menu</h2><div id="mbody" class="col">
 <label>Go to puzzle # <input id="gn" type="number" min="1"></label><button id="gb">Go</button>
 <button id="nx">Next puzzle</button><button id="hm">Hard mode: off</button><button id="wc">Word Completer: off</button><button id="fc">My facts (0)</button><button id="hint"><img alt=""><span>Imma need a pookie hint</span></button>
-<button id="ex">Copy backup</button><button id="im">Restore backup</button><p id="info" style="font-size:12px;opacity:.6;margin:0"></p></div><button class="cl">Close</button></div></div>
+<button id="abb">About</button><button id="ex">Copy backup</button><button id="im">Restore backup</button><p id="info" style="font-size:12px;opacity:.6;margin:0"></p></div><button class="cl">Close</button></div></div>
 <div class="ov" id="rw"><div class="card"><img id="rwi" alt=""><h2 id="rwt" style="margin:0 0 8px"></h2><p id="rwf" style="font-size:18px;line-height:1.4"></p><button id="rwb">Nice!</button></div></div>
 <div class="ov" id="fo"><div class="card" style="text-align:left"><h2 id="fot" style="margin:0 0 8px;text-align:center"></h2><div id="fl"></div><button class="cl" style="margin-top:12px;width:100%">Close</button></div></div>
+<div class="ov" id="ab"><div class="card"><img id="abi" alt=""><h2 id="abh"></h2><div id="abt"></div><button class="cl" style="margin-top:12px;width:100%">Close</button></div></div>
 <div class="ov" id="st"><div class="card"><h2 id="rt" style="margin:0 0 6px"></h2><div class="stats" id="ss"></div><div class="stats" id="ss2"></div><div id="ds"></div><p id="ans"></p><p id="hn" style="margin:6px 0"></p><p id="rp" style="margin:6px 0;opacity:.85"></p><button id="nx2">Next puzzle</button> <button class="cl">Close</button></div></div>
 <script src="custom/settings.js"></script><script src="app.js"></script></body></html>
