@@ -3,8 +3,8 @@
 importScripts('custom/settings.js');
 const M=self.MESSAGES,C='custom/',V=M.cacheName||'wordle-kit';
 const F=['./','index.html','app.js','manifest.json','icon-180.png','icon-192.png','icon-512.png',
- ...['settings.js','words.txt','guesses.txt','definitions.txt','greetings.txt','nicknames1.txt','nicknames2.txt','wrong.txt','quick.txt','win.txt','facts.txt'].map(f=>C+f),
- C+'img/speaker.jpg',C+'img/hint.jpg',C+'img/reward.jpg'];
+ ...['settings.js','words.txt','guesses.txt','definitions.txt','greetings.txt','nicknames1.txt','nicknames2.txt','wrong.txt','quick.txt','win.txt','facts.txt','about.txt'].map(f=>C+f),
+ C+'img/speaker.jpg',C+'img/hint.jpg',C+'img/reward.jpg',C+'img/about.jpg'];
 for(let i=1;i<=(M.winImages||0);i++)F.push(`${C}img/win/${i}.jpg`);
 for(let i=1;i<=(M.lossImages||0);i++)F.push(`${C}img/loss/${i}.jpg`);
 // A missing optional file never breaks the install.
